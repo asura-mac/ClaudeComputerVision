@@ -16,7 +16,7 @@ def check_argv():
     if filename.endswith((".jpg", ".jpeg", ".png")):
         return f'Inspecting {sys.argv[1]}'
     else:
-        return f'Invalid argument'
+        sys.exit('Invalid argument')
 
 if __name__=="__main__":
     main()
